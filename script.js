@@ -1,3 +1,17 @@
+// Proteksi Tambahan: Mencegah Debugging
+setInterval(function () {
+    checkDebugger();
+}, 1000);
+
+function checkDebugger() {
+    const startTime = new Date().getTime();
+    debugger; // Jika DevTools terbuka, script akan berhenti di sini
+    const endTime = new Date().getTime();
+    if (endTime - startTime > 100) {
+        document.body.innerHTML = "<h1>Akses Dilarang: Tindakan Ilegal Terdeteksi</h1>";
+    }
+}
+
 const overlay = document.getElementById('privacy-overlay');
 const body = document.querySelector('body');
 
