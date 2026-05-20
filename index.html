@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Tech Solution | Jasa Otomatisasi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="privacy-overlay">
+    <h1>KONTEN DILINDUNGI</h1>
+    <p>Fitur pemindaian/pencarian gambar dilarang di website ini.</p>
+</div>
+
+    <nav class="navbar">
+        <div class="logo">IoT<span>Tech</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Masa Depan <br><span>Otomatisasi</span></h1>
+            <p>Solusi IoT Cerdas untuk Industri, Pertanian, dan Rumah Tangga dengan teknologi mutakhir.</p>
+            <button class="btn-main" onclick="mulaiProyekAksi()">Mulai Proyek</button>
+        </div>
+        
+        <div class="hero-3d-box">
+            <div class="cube">
+                <div class="face front">IoT</div>
+                <div class="face back">Smart</div>
+                <div class="face right">Tech</div>
+                <div class="face left">Auto</div>
+                <div class="face top">Logic</div>
+                <div class="face bottom">Build</div>
+            </div>
+        </div>
+    </header>
+
+   <section id="tentang" class="section">
+    <div class="container about-wrapper">
+        <div class="about-text">
+            <h2>Tentang Kami</h2>
+            <p class="lead">
+                Kami adalah pionir dalam solusi integrasi sistem berbasis <strong>Internet of Things (IoT)</strong> yang berfokus pada transformasi digital untuk berbagai sektor industri di Indonesia.
+            </p>
+            <div class="about-grid">
+                <div class="about-item">
+                    <h4>Visi Kami</h4>
+                    <p>Menjadi mitra utama dalam menciptakan ekosistem cerdas yang menghubungkan teknologi dengan kebutuhan manusia guna meningkatkan produktivitas secara signifikan.</p>
+                </div>
+                <div class="about-item">
+                    <h4>Misi Kami</h4>
+                    <p>Menyediakan perangkat otomatisasi yang handal, mudah digunakan, dan terjangkau bagi pelaku usaha mikro hingga skala industri besar.</p>
+                </div>
+            </div>
+            <p class="description">
+                Berawal dari semangat inovasi di bidang robotika dan pemrograman, tim kami telah menangani berbagai proyek mulai dari sistem monitoring suhu gudang farmasi, kontrol irigasi pintar, hingga sistem manajemen energi gedung. Kami percaya bahwa setiap masalah memiliki solusi otomatisasi yang cerdas. 
+                Dengan dukungan teknologi sensor terbaru dan integrasi cloud, kami memastikan setiap data yang dihasilkan alat kami dapat diakses secara real-time dari mana saja.
+            </p>
+            <div class="stats">
+                <div class="stat-box"><strong>50+</strong><br>Proyek Selesai</div>
+                <div class="stat-box"><strong>100%</strong><br>Custom Hardware</div>
+                <div class="stat-box"><strong>24/7</strong><br>Sistem Monitoring</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="layanan" class="grid-container">
+        <div class="card">
+            <div class="icon">🚀</div>
+            <h3>Monitoring Industri</h3>
+            <p>Sensor real-time untuk efisiensi mesin pabrik Anda.</p>
+        </div>
+        <div class="card">
+            <div class="icon">🌿</div>
+            <h3>Smart Farming</h3>
+            <p>Otomatisasi irigasi dan nutrisi tanaman berbasis data.</p>
+        </div>
+        <div class="card">
+            <div class="icon">🏠</div>
+            <h3>Smart Home</h3>
+            <p>Kendali penuh rumah dalam satu genggaman aplikasi.</p>
+        </div>
+    </section>
+
+    <section id="galeri" class="section">
+        <div class="container">
+            <h2>Galeri Projek</h2>
+            <div class="gallery-grid">
+                <div class="img-box"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=300" alt="Proyek 1"></div>
+                <div class="img-box"><img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=300" alt="Proyek 2"></div>
+                <div class="img-box"><img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&w=300" alt="Proyek 3"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="hitung" class="section">
+    <div class="container">
+        <h2>Kalkulator Estimasi Proyek</h2>
+        <div class="calc-box card">
+            <p>Pilih tingkat kesulitan alat:</p>
+            <select id="tingkatKesulitan">
+                <option value="500000">Sederhana (1-2 Sensor)</option>
+                <option value="1500000">Menengah (Monitoring + Web)</option>
+                <option value="3500000">Kompleks (Full Dashboard + Kontrol)</option>
+            </select>
+            <button class="btn-main" style="margin-top: 15px;" onclick="hitungBiaya()">Cek Estimasi</button>
+            <h3 id="hasilHitung" style="margin-top: 20px; color: var(--primary);">Rp 0</h3>
+        </div>
+    </div>
+</section>
+
+
+    <section id="kontak" class="section">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <form id="contactForm" class="modern-form" onsubmit="return validateForm(event)">
+                <div class="form-group">
+                    <input type="text" id="nama" placeholder="Nama Lengkap" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email Aktif" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="pesan" placeholder="Ceritakan detail proyek Anda..." rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+    <div class="footer-content">
+        <p>&copy; 2026 <strong>Rasyid</strong> - 2431417041</p>
+        <p>Hubungi: <a href="tel:6281234567890" style="color: var(--primary);">+62 856-9280-9583</a></p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
